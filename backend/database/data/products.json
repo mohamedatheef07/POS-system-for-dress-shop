@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "barcode": "01",
+    "name": "OLD MONEY STYLE T SHIRTS ",
+    "category_id": 1,
+    "brand": "ATH",
+    "size": "S",
+    "color": "-",
+    "price": 1500,
+    "quantity": 6,
+    "image_url": "/uploads/1779095804100-oldmoney.jpg",
+    "description": "super Quality impoted",
+    "date_added": "2026-05-18T09:16:44.110Z"
+  },
+  {
+    "id": 2,
+    "barcode": "02",
+    "name": "Long Skirt",
+    "category_id": 2,
+    "brand": "",
+    "size": "M",
+    "color": "",
+    "price": 1200,
+    "quantity": 40,
+    "image_url": "",
+    "description": "",
+    "date_added": "2026-05-19T19:56:16.812Z"
+  }
+]

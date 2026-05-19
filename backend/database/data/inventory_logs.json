@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "product_id": 1,
+    "user_id": 2,
+    "type": "sale",
+    "quantity": -1,
+    "note": "Sold in Invoice #NM-1779093813447",
+    "created_at": "2026-05-18T08:43:33.449Z"
+  },
+  {
+    "id": 2,
+    "product_id": 4,
+    "user_id": 2,
+    "type": "sale",
+    "quantity": -2,
+    "note": "Sold in Invoice #NM-1779093813447",
+    "created_at": "2026-05-18T08:43:33.449Z"
+  },
+  {
+    "id": 3,
+    "product_id": 1,
+    "user_id": 1,
+    "type": "stock-in",
+    "quantity": 5,
+    "note": "Initial Stock seeding",
+    "created_at": "2026-05-18T09:16:44.113Z"
+  },
+  {
+    "id": 4,
+    "product_id": 1,
+    "user_id": 1,
+    "type": "adjustment",
+    "quantity": 1,
+    "note": "Returned from voided Invoice #NM-1779093813447",
+    "created_at": "2026-05-18T09:35:53.943Z"
+  },
+  {
+    "id": 5,
+    "product_id": 4,
+    "user_id": 1,
+    "type": "adjustment",
+    "quantity": 2,
+    "note": "Returned from voided Invoice #NM-1779093813447",
+    "created_at": "2026-05-18T09:35:53.943Z"
+  },
+  {
+    "id": 6,
+    "product_id": 1,
+    "user_id": 1,
+    "type": "sale",
+    "quantity": -1,
+    "note": "Sold in Invoice #NM-1779171203327",
+    "created_at": "2026-05-19T06:13:23.330Z"
+  },
+  {
+    "id": 7,
+    "product_id": 1,
+    "user_id": 1,
+    "type": "sale",
+    "quantity": -2,
+    "note": "Sold in Invoice #NM-1779219093636",
+    "created_at": "2026-05-19T19:31:33.637Z"
+  },
+  {
+    "id": 8,
+    "product_id": 1,
+    "user_id": 1,
+    "type": "sale",
+    "quantity": -1,
+    "note": "Sold in Invoice #NM-1779219808361",
+    "created_at": "2026-05-19T19:43:28.362Z"
+  },
+  {
+    "id": 9,
+    "product_id": 1,
+    "user_id": 1,
+    "type": "sale",
+    "quantity": -1,
+    "note": "Sold in Invoice #NM-1779220370548",
+    "created_at": "2026-05-19T19:52:50.549Z"
+  },
+  {
+    "id": 10,
+    "product_id": 2,
+    "user_id": 1,
+    "type": "stock-in",
+    "quantity": 20,
+    "note": "Initial Stock seeding",
+    "created_at": "2026-05-19T19:56:16.816Z"
+  }
+]

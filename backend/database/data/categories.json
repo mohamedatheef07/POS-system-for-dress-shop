@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Gents Wear",
+    "description": "Mens Shirts, Trousers, T-shirts and Denim"
+  },
+  {
+    "id": 2,
+    "name": "Ladies Wear",
+    "description": "Dresses, Frocks, Skirts, Tops and Sarees"
+  },
+  {
+    "id": 3,
+    "name": "Kids Wear",
+    "description": "Clothing items for children of all ages"
+  },
+  {
+    "id": 4,
+    "name": "Accessories",
+    "description": "Belts, Wallets, Bags, and Jewelry"
+  },
+  {
+    "id": 5,
+    "name": "Footwear",
+    "description": "Shoes, Sandals, and Socks"
+  }
+]

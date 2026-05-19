@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "username": "ashraf",
+    "password": "$2a$10$JKquQ1xJyRNyDarvGFZP7uPKcWOGNcqyPYJyNTJXMzLwSKadwjmdO",
+    "name": "Mohamed Ashraf",
+    "email": "mohamedatheef823@gmail.com",
+    "phone": "0786121250",
+    "role": "admin",
+    "status": "active",
+    "created_at": "2026-05-18T08:34:45.529Z"
+  },
+  {
+    "id": 2,
+    "username": "arham",
+    "password": "$2a$10$l9cpKasyjV1Y9QOYqP5nEO16rEdkRSqQwkZqhh2nx/EsnCDWpV1i6",
+    "name": "Mohamed arham",
+    "email": "mohamedatheef823@gmail.com",
+    "phone": "0786121250",
+    "role": "cashier",
+    "status": "active",
+    "created_at": "2026-05-18T08:34:45.529Z"
+  }
+]
