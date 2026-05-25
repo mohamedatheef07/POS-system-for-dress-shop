@@ -334,17 +334,31 @@ const POSBilling = () => {
                   setActiveCustomer(null);
                   setCustomerPhone('');
                 }}
-                class="px-3 py-2.5 bg-rose-50 border border-rose-200 text-rose-600 rounded-xl text-[10px] font-bold"
+                class="px-3 py-2.5 bg-rose-50 border border-rose-200 text-rose-600 rounded-xl text-[10px] font-bold transition-all active:scale-[0.98]"
               >
                 Clear
               </button>
             ) : (
-              <button
-                type="submit"
-                class="px-4 py-2.5 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-[10px] font-bold"
-              >
-                Link
-              </button>
+              <div class="flex items-center space-x-1.5">
+                <button
+                  type="submit"
+                  class="px-3.5 py-2.5 bg-slate-800 hover:bg-slate-900 text-white rounded-xl text-[10px] font-bold transition-all active:scale-[0.98]"
+                  title="Link Existing Customer"
+                >
+                  Link
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setNewCustPhone(customerPhone);
+                    setShowRegModal(true);
+                  }}
+                  class="p-2.5 bg-brand-50 hover:bg-brand-100 dark:bg-brand-950/20 dark:hover:bg-brand-900/30 text-brand-600 dark:text-brand-400 rounded-xl border border-brand-100 dark:border-brand-900/30 transition-all active:scale-[0.98] flex items-center justify-center"
+                  title="Quick Register Customer"
+                >
+                  <UserPlus className="w-4.5 h-4.5" />
+                </button>
+              </div>
             )}
           </form>
         </div>
